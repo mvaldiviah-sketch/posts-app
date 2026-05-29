@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+}
+
+.app-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.app-box {
+  display: inline-block;
+  border: 1px solid #999;
+  padding: 10px;
+  min-width: 480px;
+}
+
+/* ── Filter bar ── */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 6px;
+  justify-content: space-between;
+}
+
+.filter-input {
+  flex: 1;
+  border: 1px solid #999;
+  padding: 3px 6px;
+  font-size: 13px;
+  height: 24px;
+}
+
+.btn-search {
+  border: 1px solid #999;
+  background: #e8e8e8;
+  padding: 3px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  height: 24px;
+}
+
+.btn-search:hover {
+  background: #d0d0d0;
+}
+
+/* ── Table ── */
+.posts-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+}
+
+.posts-table th,
+.posts-table td {
+  border: 1px solid #999;
+  padding: 3px 8px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.posts-table th {
+  background: #e8e8e8;
+  font-weight: bold;
+}
+
+.posts-table tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.btn-delete {
+  border: none;
+  background: none;
+  color: #000;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.btn-delete:hover {
+  color: #c00;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.status-msg {
+  font-size: 13px;
+  padding: 6px;
+  color: #555;
+}
+
+.status-msg.error {
+  color: red;
+}
+
+/* ── Form ── */
+.post-form {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.form-input {
+  border: 1px solid #999;
+  padding: 3px 6px;
+  font-size: 13px;
+  height: 24px;
+  flex: 1;
+}
+
+.btn-create {
+  border: 1px solid #999;
+  background: #e8e8e8;
+  padding: 3px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  height: 24px;
+  white-space: nowrap;
+}
+
+.btn-create:hover {
+  background: #d0d0d0;
+}
